@@ -1,0 +1,6 @@
+{
+  "folder": "00-总览/日志",
+  "format": "YYYY-MM-DD",
+  "template": "08-模板/每日计划",
+  "autorun": false
+}

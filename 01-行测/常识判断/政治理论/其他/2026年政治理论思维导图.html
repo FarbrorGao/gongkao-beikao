@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026年政治理论思维导图</title>
+  <style>
+    :root { --ink:#1e293b; --muted:#64748b; --paper:#f8fafc; --line:#cbd5e1; --red:#be123c; --gold:#a16207; --green:#047857; --blue:#0369a1; --violet:#6d28d9; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:var(--paper); font-family:"PingFang SC","Microsoft YaHei",sans-serif; }
+    header { padding:28px max(24px,calc((100% - 1440px)/2)); background:#fff; border-bottom:1px solid var(--line); }
+    h1 { margin:0; font-size:26px; font-weight:700; letter-spacing:0; }
+    header p { margin:8px 0 0; color:var(--muted); font-size:14px; }
+    main { width:min(1440px,100%); margin:0 auto; padding:28px 24px 48px; }
+    .legend { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:24px; }
+    .legend span { font-size:13px; padding:5px 9px; border:1px solid var(--line); background:#fff; }
+    .map { display:grid; grid-template-columns: minmax(220px,1fr) minmax(450px,2.2fr) minmax(220px,1fr); gap:22px; align-items:center; }
+    .trunk { position:relative; }
+    .root { background:#172554; color:#fff; padding:24px; text-align:center; font-size:22px; font-weight:700; border-radius:6px; box-shadow:0 8px 20px rgba(15,23,42,.18); }
+    .root small { display:block; margin-top:9px; font-size:13px; font-weight:400; color:#bfdbfe; }
+    .branch { position:relative; background:#fff; border:1px solid var(--line); border-left:5px solid var(--blue); border-radius:5px; margin:14px 0; }
+    .branch::before { content:""; position:absolute; width:22px; height:1px; background:var(--line); top:30px; left:-23px; }
+    .branch h2 { margin:0; padding:11px 14px; font-size:16px; cursor:pointer; user-select:none; display:flex; justify-content:space-between; align-items:center; }
+    .branch h2::after { content:"−"; color:var(--muted); font-size:20px; line-height:1; }
+    .branch.collapsed h2::after { content:"+"; }
+    .branch .content { padding:0 14px 13px; }
+    .branch.collapsed .content { display:none; }
+    .branch ul { margin:0; padding-left:18px; font-size:13px; line-height:1.7; }
+    .branch li { margin:2px 0; }
+    .branch strong { font-weight:700; }
+    .b-red { border-left-color:var(--red); } .b-gold { border-left-color:var(--gold); } .b-green { border-left-color:var(--green); } .b-violet { border-left-color:var(--violet); }
+    .center { padding:0 8px; }
+    .central { border:2px solid #1d4ed8; background:#eff6ff; padding:18px; border-radius:6px; text-align:center; font-size:19px; font-weight:700; }
+    .central p { margin:8px 0 0; font-size:13px; line-height:1.6; color:#334155; font-weight:400; }
+    .chapter-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:16px; }
+    .chapter { background:#fff; border:1px solid var(--line); border-top:4px solid var(--blue); padding:10px; min-height:106px; }
+    .chapter h3 { margin:0 0 5px; font-size:14px; } .chapter p { margin:0; font-size:12px; line-height:1.65; color:#475569; }
+    .chapter:nth-child(3n+2){border-top-color:var(--green)} .chapter:nth-child(3n){border-top-color:var(--gold)}
+    .note { padding:15px 17px; margin-top:24px; border-left:4px solid var(--red); background:#fff; font-size:13px; line-height:1.7; }
+    @media (max-width:950px) { .map { grid-template-columns:1fr; } .trunk { order:-1; } .branch::before { display:none; } .chapter-grid { grid-template-columns:1fr; } }
+    @media print { header { padding:14px 24px; } main { padding:16px; } .branch { break-inside:avoid; } }
+  </style>
+</head>
+<body>
+<header>
+  <h1>2026年政治理论思维导图</h1>
+  <p>点击任一分支标题可收起或展开。建议先看中心主线，再沿各分支背诵关键词。</p>
+</header>
+<main>
+  <div class="legend"><span>总纲</span><span>新思想十七节</span><span>时政理论</span><span>马克思主义基本原理</span><span>做题与复习</span></div>
+  <section class="map">
+    <div>
+      <article class="branch b-red">
+        <h2>导论：新思想总纲</h2><div class="content"><ul>
+          <li><strong>两个结合</strong>：马原同中国具体实际、中华优秀传统文化相结合</li>
+          <li><strong>四组概括</strong>：十个明确、十四个坚持、十三个方面成就、六个必须坚持</li>
+          <li><strong>十个明确</strong>：主体内容、骨架、统摄作用</li>
+          <li><strong>六个必须坚持</strong>：人民、自信、守正、问题、系统、天下</li>
+          <li><strong>两个确立</strong>：新时代事业成就和变革的决定性因素</li>
+        </ul></div>
+      </article>
+      <article class="branch b-green">
+        <h2>时政理论</h2><div class="content"><ul>
+          <li><strong>讲话</strong>：十五五、民营经济、对外开放、上合金砖、地方考察</li>
+          <li><strong>会议</strong>：二十届三中全会、中央城市工作会、政治局、财经委</li>
+          <li><strong>文件</strong>：经济、三农、民生、教育、党建、司法、数字政府</li>
+          <li><strong>记忆法</strong>：出处 → 政策主线 → 数字/时间 → 易错点</li>
+        </ul></div>
+      </article>
+      <article class="branch b-gold">
+        <h2>马克思主义基本原理</h2><div class="content"><ul>
+          <li><strong>哲学</strong>：唯物论、辩证法、认识论、唯物史观</li>
+          <li><strong>核心</strong>：物质决定意识；联系与发展；矛盾；实践；社会规律</li>
+          <li><strong>政经</strong>：商品二因素、劳动二重性、剩余价值、资本</li>
+          <li><strong>公式</strong>：m′=m/v；p′=m/(c+v)</li>
+        </ul></div>
+      </article>
+    </div>
+    <div class="center">
+      <div class="central">政治理论<br>背诵主线<p>总纲 → 新思想十七节 → 时政 → 马原 → 题目反推</p></div>
+      <div class="chapter-grid">
+        <article class="chapter"><h3>01 道路与新时代</h3><p>四个自信；社会主要矛盾；五位一体；四个全面。</p></article>
+        <article class="chapter"><h3>02 中国式现代化</h3><p>中国梦；两步走；五大特色；共同富裕；五项原则。</p></article>
+        <article class="chapter"><h3>03 党的全面领导</h3><p>最本质特征；最大优势；最高政治领导力量。</p></article>
+        <article class="chapter"><h3>04 人民立场</h3><p>人民至上；群众路线；民心；三次分配；共同富裕。</p></article>
+        <article class="chapter"><h3>05 改革开放</h3><p>关键一招；总目标；七个聚焦；改革发展稳定。</p></article>
+        <article class="chapter"><h3>06 高质量发展</h3><p>首要任务；五大理念；双循环；新质生产力。</p></article>
+        <article class="chapter"><h3>07 教育科技人才</h3><p>基础战略支撑；立德树人；四个面向；人才第一资源。</p></article>
+        <article class="chapter"><h3>08 全过程人民民主</h3><p>最广泛真实管用；人大制度；协商民主；基层民主。</p></article>
+        <article class="chapter"><h3>09 全面依法治国</h3><p>法治体系和法治国家；依宪治国；公正司法。</p></article>
+        <article class="chapter"><h3>10 文化强国</h3><p>文化自信；二为双百；意识形态；五大文明特性。</p></article>
+        <article class="chapter"><h3>11 民生社会建设</h3><p>就业优先；社保；健康中国；共建共治共享。</p></article>
+        <article class="chapter"><h3>12 生态文明</h3><p>两山理念；双碳；自然恢复为主；系统治理。</p></article>
+        <article class="chapter"><h3>13 国家安全</h3><p>人民宗旨；政治根本；经济基础；统筹发展安全。</p></article>
+        <article class="chapter"><h3>14 国防军队</h3><p>听党指挥；能打胜仗；作风优良；三步走。</p></article>
+        <article class="chapter"><h3>15 一国两制统一</h3><p>一个中国；一国前提；中央全面管治权；爱国者治港澳。</p></article>
+        <article class="chapter"><h3>16 大国外交</h3><p>人类命运共同体；共商共建共享；一带一路；多边主义。</p></article>
+        <article class="chapter"><h3>17 全面从严治党</h3><p>自我革命；三不腐；政治建设；人民监督。</p></article>
+      </div>
+    </div>
+    <div>
+      <article class="branch b-violet">
+        <h2>高频数字与定位</h2><div class="content"><ul>
+          <li>碳达峰/碳中和：<strong>2030 / 2060</strong></li>
+          <li>强军：<strong>2027 / 2035 / 本世纪中叶</strong></li>
+          <li>改革任务：<strong>2029</strong></li>
+          <li>高质量发展：现代化建设<strong>首要任务</strong></li>
+          <li>人大制度：<strong>根本政治制度</strong></li>
+          <li>自我革命：跳出历史周期率<strong>第二个答案</strong></li>
+        </ul></div>
+      </article>
+      <article class="branch b-red">
+        <h2>命题人挖坑</h2><div class="content"><ul>
+          <li>固定<strong>搭配</strong>替换</li>
+          <li><strong>对立词</strong>偷换：提高/降低、开放/限制</li>
+          <li>成套表述<strong>顺序</strong>颠倒</li>
+          <li><strong>绝对化</strong>：所有、一律、只能、唯一</li>
+          <li><strong>层级</strong>混用：首要、根本、核心、关键</li>
+          <li><strong>数字、时间、范围</strong>偷换</li>
+        </ul></div>
+      </article>
+      <article class="branch b-blue">
+        <h2>复习路径</h2><div class="content"><ul>
+          <li>第 1 轮：背目录和总纲</li>
+          <li>第 2 轮：十七节“标题—关键词—句子”</li>
+          <li>第 3 轮：时政按讲话—会议—文件建索引</li>
+          <li>第 4 轮：真题错题按“坑型”归类</li>
+          <li><strong>冲刺口诀</strong>：先总纲，后十七；先政策，后细节；先原文，后做题。</li>
+        </ul></div>
+      </article>
+    </div>
+  </section>
+  <aside class="note"><strong>背诵顺序：</strong>从中心开始，先复述“五条主线”；第二步逐格背十七节；第三步将时政对应到十七节相关领域；最后以“挖坑清单”检查错题。页面可直接打印，或点击各分支标题收起已掌握内容。</aside>
+</main>
+<script>
+  document.querySelectorAll('.branch h2').forEach((heading) => heading.addEventListener('click', () => heading.parentElement.classList.toggle('collapsed')));
+</script>
+</body>
+</html>

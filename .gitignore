@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Obsidian 工作区状态（每次开关标签页都会变）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/plugins/*/data.json
+.obsidian/plugins/*/data.json.bak
+
+# 讲义 PDF（机构版权内容，不入库）
+*.pdf
+*.pdf.annot.json
+
+# 本地刷题插件独立成仓，此处不重复跟踪
+.obsidian/plugins/local-exam-quiz/
+
+# AI 工具本地状态（可能含密钥，禁止公开）
+.claude/
+.claudian/
+.copilot/
+copilot/
+
+# 回收站 / 冲突副本
+.trash/
+*.conflicted*
