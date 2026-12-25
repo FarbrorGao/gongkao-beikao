@@ -4,5 +4,6 @@
   "newFileFolder": "00-总览",
   "useMarkdownLinks": false,
   "alwaysUpdateLinks": true,
-  "showFrontmatter": true
+  "showFrontmatter": true,
+  "promptDelete": false
 }
